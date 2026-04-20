@@ -1,0 +1,8 @@
+{
+  "name": "Captain Fatma ElSayed | Karate & Fitness",
+  "description": "High-impact marketing portfolio for Captain Fatma ElSayed. Features include a training showcase, AI-powered marketing video generator, and an AI Training Sensei.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
